@@ -14,6 +14,9 @@ I do not mind if you use the code, just give it credit where it's due.
 # Future plans:
 
 Add model selecting (instead of having to modify the code to change the model)
+
 Add Support for MADLAD-400 (a bigger and better model compared to NLLB-200)
+
 Add more stats and customizable options
+
 (Maybe) Make a browser extension that does the same thing as this but for websites
